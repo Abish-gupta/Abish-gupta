@@ -1,16 +1,38 @@
-## Hi there 👋
+Hi, I'm Abish Gupta 👋
 
-<!--
-**Abish-gupta/Abish-gupta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Founder @ aGi – AI Automation Agency
+📍 Mumbai, India
 
-Here are some ideas to get you started:
+I help businesses eliminate manual work using AI agents and automation systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Build
+
+- AI Agents (RAG, Multi-Agent Systems)
+- Workflow Automation (n8n, APIs, Webhooks)
+- Business Process Automation
+- No-code + Python solutions
+
+Goal: Reduce cost, save time, and scale operations.
+
+## Featured Projects
+
+- **aGi Central Intelligence** - https://github.com/Abish-gupta/aGi-Central-Intelligence
+- **RAG AI Agent – Document Q&A** - https://github.com/Abish-gupta/RAG-AI-Agent-No-Code-Doc-QA
+- **Customer Request Automation** - https://github.com/Abish-gupta/customer-request-automation
+
+## Tech Stack
+
+**AI / LLM:** OpenAI · RAG · LangChain · CrewAI
+**Automation:** n8n · APIs · Webhooks
+**Languages:** Python · SQL · JavaScript
+
+## Currently Building
+
+Scaling aGi into a full AI Automation Platform.
+
+## Connect
+
+- **Website:** https://abishgupta.com
+- **LinkedIn:** https://www.linkedin.com/in/abishgupta
+
+If you're a founder or business owner exploring AI automation, let's connect.
