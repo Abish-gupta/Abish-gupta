@@ -1,6 +1,6 @@
 # Hi, I'm Abish Gupta 👋
 
-🚀 **Founder @ aGi — AI Automation Agency** | 📍 Mumbai, India
+🚀 **Founder @ aGi Solutions — AI Automation Agency** | 📍 Mumbai, India
 
 I help businesses eliminate manual work by building intelligent AI agents and automation systems.
 
@@ -21,7 +21,6 @@ I help businesses eliminate manual work by building intelligent AI agents and au
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| **aGi Central Intelligence** | Central AI hub for business automation | Python, APIs |
 | **RAG AI Agent** | Document Q&A automation with RAG | n8n, Supabase, OpenAI |
 | **Customer Request Automation** | End-to-end customer request handling | JavaScript, Gmail API, Google Sheets |
 | **Delivery Route Optimisation** | Python-based route optimization tool | Python, Web App |
